@@ -1,0 +1,714 @@
+{
+  "fields": {
+    "hero_1": {
+      "group": "Главный экран",
+      "label": "Преображенский",
+      "default": "Преображенский",
+      "kind": "text"
+    },
+    "hero_2": {
+      "group": "Главный экран",
+      "label": "Учебный и оборонно-спортивный центр. Спорт, образование, командные мероприятия и детский о",
+      "default": "Учебный и оборонно-спортивный центр. Спорт, образование, командные мероприятия и детский отдых.",
+      "kind": "text"
+    },
+    "stats_1": {
+      "group": "Показатели",
+      "label": "10+ га",
+      "default": "10+ га",
+      "kind": "text"
+    },
+    "stats_2": {
+      "group": "Показатели",
+      "label": "Территория центра",
+      "default": "Территория центра",
+      "kind": "text"
+    },
+    "stats_3": {
+      "group": "Показатели",
+      "label": "250",
+      "default": "250",
+      "kind": "text"
+    },
+    "stats_4": {
+      "group": "Показатели",
+      "label": "Мест в столовой",
+      "default": "Мест в столовой",
+      "kind": "text"
+    },
+    "stats_5": {
+      "group": "Показатели",
+      "label": "200",
+      "default": "200",
+      "kind": "text"
+    },
+    "stats_6": {
+      "group": "Показатели",
+      "label": "Мест в зале мероприятий",
+      "default": "Мест в зале мероприятий",
+      "kind": "text"
+    },
+    "stats_7": {
+      "group": "Показатели",
+      "label": "365",
+      "default": "365",
+      "kind": "text"
+    },
+    "stats_8": {
+      "group": "Показатели",
+      "label": "Круглогодичная работа",
+      "default": "Круглогодичная работа",
+      "kind": "text"
+    },
+    "programs_1": {
+      "group": "Программы",
+      "label": "Программы центра",
+      "default": "Программы центра",
+      "kind": "text"
+    },
+    "programs_2": {
+      "group": "Программы",
+      "label": "Выберите интересующее направление. Подробные материалы открываются на исходном сайте фонда",
+      "default": "Выберите интересующее направление. Подробные материалы открываются на исходном сайте фонда.",
+      "kind": "text"
+    },
+    "programs_3": {
+      "group": "Программы",
+      "label": "Детские лагеря",
+      "default": "Детские лагеря",
+      "kind": "text"
+    },
+    "programs_4": {
+      "group": "Программы",
+      "label": "Отдых, спорт и общение в загородном центре.",
+      "default": "Отдых, спорт и общение в загородном центре.",
+      "kind": "text"
+    },
+    "programs_5": {
+      "group": "Программы",
+      "label": "Школьные сборы",
+      "default": "Школьные сборы",
+      "kind": "text"
+    },
+    "programs_6": {
+      "group": "Программы",
+      "label": "Выездные мероприятия для образовательных организаций.",
+      "default": "Выездные мероприятия для образовательных организаций.",
+      "kind": "text"
+    },
+    "programs_7": {
+      "group": "Программы",
+      "label": "Военные сборы",
+      "default": "Военные сборы",
+      "kind": "text"
+    },
+    "programs_8": {
+      "group": "Программы",
+      "label": "Архив и информация об учебных сборах центра.",
+      "default": "Архив и информация об учебных сборах центра.",
+      "kind": "text"
+    },
+    "programs_9": {
+      "group": "Программы",
+      "label": "Тимбилдинг и квесты",
+      "default": "Тимбилдинг и квесты",
+      "kind": "text"
+    },
+    "programs_10": {
+      "group": "Программы",
+      "label": "Командные мероприятия и совместный отдых.",
+      "default": "Командные мероприятия и совместный отдых.",
+      "kind": "text"
+    },
+    "programs_11": {
+      "group": "Программы",
+      "label": "Профессиональные курсы",
+      "default": "Профессиональные курсы",
+      "kind": "text"
+    },
+    "programs_12": {
+      "group": "Программы",
+      "label": "Материалы и программы для взрослых.",
+      "default": "Материалы и программы для взрослых.",
+      "kind": "text"
+    },
+    "programs_13": {
+      "group": "Программы",
+      "label": "Развлечения и отдых",
+      "default": "Развлечения и отдых",
+      "kind": "text"
+    },
+    "programs_14": {
+      "group": "Программы",
+      "label": "Спортивная инфраструктура и досуг.",
+      "default": "Спортивная инфраструктура и досуг.",
+      "kind": "text"
+    },
+    "center_1": {
+      "group": "О центре",
+      "label": "Пространство для развития",
+      "default": "Пространство для развития",
+      "kind": "text"
+    },
+    "center_2": {
+      "group": "О центре",
+      "label": "Центр в Новой Москве располагает спортивными площадками, учебными помещениями и жилыми кор",
+      "default": "Центр в Новой Москве располагает спортивными площадками, учебными помещениями и жилыми корпусами для проведения мероприятий в течение года.",
+      "kind": "text"
+    },
+    "center_3": {
+      "group": "О центре",
+      "label": "Спортивные залы",
+      "default": "Спортивные залы",
+      "kind": "text"
+    },
+    "center_4": {
+      "group": "О центре",
+      "label": "Скалодром",
+      "default": "Скалодром",
+      "kind": "text"
+    },
+    "center_5": {
+      "group": "О центре",
+      "label": "Учебные классы",
+      "default": "Учебные классы",
+      "kind": "text"
+    },
+    "center_6": {
+      "group": "О центре",
+      "label": "Жилые корпуса",
+      "default": "Жилые корпуса",
+      "kind": "text"
+    },
+    "center_7": {
+      "group": "О центре",
+      "label": "Столовая",
+      "default": "Столовая",
+      "kind": "text"
+    },
+    "center_8": {
+      "group": "О центре",
+      "label": "Медицинский пункт",
+      "default": "Медицинский пункт",
+      "kind": "text"
+    },
+    "fund_1": {
+      "group": "Фонд",
+      "label": "Фонд Спецназ ВДВ",
+      "default": "Фонд Спецназ ВДВ",
+      "kind": "text"
+    },
+    "fund_2": {
+      "group": "Фонд",
+      "label": "Информация о благотворительном фонде, его деятельности и официальных документах.",
+      "default": "Информация о благотворительном фонде, его деятельности и официальных документах.",
+      "kind": "text"
+    },
+    "fund_3": {
+      "group": "Фонд",
+      "label": "Торжественные мероприятия",
+      "default": "Торжественные мероприятия",
+      "kind": "text"
+    },
+    "fund_4": {
+      "group": "Фонд",
+      "label": "Кадр из предоставленного архива. Дата съёмки не указана.",
+      "default": "Кадр из предоставленного архива. Дата съёмки не указана.",
+      "kind": "text"
+    },
+    "fund_5": {
+      "group": "Фонд",
+      "label": "Сведения об организации",
+      "default": "Сведения об организации",
+      "kind": "text"
+    },
+    "fund_6": {
+      "group": "Фонд",
+      "label": "Нормативная база",
+      "default": "Нормативная база",
+      "kind": "text"
+    },
+    "fund_7": {
+      "group": "Фонд",
+      "label": "Логотипы фонда и ОСЦ",
+      "default": "Логотипы фонда и ОСЦ",
+      "kind": "text"
+    },
+    "fund_8": {
+      "group": "Фонд",
+      "label": "Благодарности",
+      "default": "Благодарности",
+      "kind": "text"
+    },
+    "news_1": {
+      "group": "Новости",
+      "label": "Новости и события",
+      "default": "Новости и события",
+      "kind": "text"
+    },
+    "news_2": {
+      "group": "Новости",
+      "label": "Последние материалы, опубликованные на исходном сайте.",
+      "default": "Последние материалы, опубликованные на исходном сайте.",
+      "kind": "text"
+    },
+    "news_3": {
+      "group": "Новости",
+      "label": "Закрытие второй смены «Письмо в прошлое»",
+      "default": "Закрытие второй смены «Письмо в прошлое»",
+      "kind": "text"
+    },
+    "news_4": {
+      "group": "Новости",
+      "label": "Занятия и события в фотографиях",
+      "default": "Занятия и события в фотографиях",
+      "kind": "text"
+    },
+    "gallery_1": {
+      "group": "Галерея",
+      "label": "Жизнь центра в фотографиях",
+      "default": "Жизнь центра в фотографиях",
+      "kind": "text"
+    },
+    "gallery_2": {
+      "group": "Галерея",
+      "label": "22 снимка: предоставленный фотоархив и архив лагеря. Выберите тему или откройте фотографию",
+      "default": "22 снимка: предоставленный фотоархив и архив лагеря. Выберите тему или откройте фотографию на весь экран.",
+      "kind": "text"
+    },
+    "docs_1": {
+      "group": "Документы",
+      "label": "Документы и информация",
+      "default": "Документы и информация",
+      "kind": "text"
+    },
+    "docs_2": {
+      "group": "Документы",
+      "label": "Актуальность требований и даты смен уточняйте в официальных публикациях и у администрации.",
+      "default": "Актуальность требований и даты смен уточняйте в официальных публикациях и у администрации.",
+      "kind": "text"
+    },
+    "docs_3": {
+      "group": "Документы",
+      "label": "Памятка родителям",
+      "default": "Памятка родителям",
+      "kind": "text"
+    },
+    "docs_4": {
+      "group": "Документы",
+      "label": "Список вещей",
+      "default": "Список вещей",
+      "kind": "text"
+    },
+    "docs_5": {
+      "group": "Документы",
+      "label": "Документы для лагеря",
+      "default": "Документы для лагеря",
+      "kind": "text"
+    },
+    "docs_6": {
+      "group": "Документы",
+      "label": "Реестр лагерей",
+      "default": "Реестр лагерей",
+      "kind": "text"
+    },
+    "docs_7": {
+      "group": "Документы",
+      "label": "Сведения об организации",
+      "default": "Сведения об организации",
+      "kind": "text"
+    },
+    "docs_8": {
+      "group": "Документы",
+      "label": "Нормативная база",
+      "default": "Нормативная база",
+      "kind": "text"
+    },
+    "docs_9": {
+      "group": "Документы",
+      "label": "Логотипы фонда и ОСЦ",
+      "default": "Логотипы фонда и ОСЦ",
+      "kind": "text"
+    },
+    "docs_10": {
+      "group": "Документы",
+      "label": "Благодарности",
+      "default": "Благодарности",
+      "kind": "text"
+    },
+    "contacts_1": {
+      "group": "Контакты",
+      "label": "Как нас найти",
+      "default": "Как нас найти",
+      "kind": "text"
+    },
+    "contacts_2": {
+      "group": "Контакты",
+      "label": "Два адреса: головной офис фонда и загородный центр.",
+      "default": "Два адреса: головной офис фонда и загородный центр.",
+      "kind": "text"
+    },
+    "contacts_3": {
+      "group": "Контакты",
+      "label": "Фонд Спецназ ВДВ",
+      "default": "Фонд Спецназ ВДВ",
+      "kind": "text"
+    },
+    "contacts_4": {
+      "group": "Контакты",
+      "label": "107370, Москва, Открытое шоссе, д. 12, стр. 2",
+      "default": "107370, Москва, Открытое шоссе, д. 12, стр. 2",
+      "kind": "text"
+    },
+    "contacts_5": {
+      "group": "Контакты",
+      "label": "+7 (499) 966-73-05",
+      "default": "+7 (499) 966-73-05",
+      "kind": "phone"
+    },
+    "contacts_6": {
+      "group": "Контакты",
+      "label": "noyvdv@yandex.ru",
+      "default": "noyvdv@yandex.ru",
+      "kind": "email"
+    },
+    "contacts_7": {
+      "group": "Контакты",
+      "label": "ОСЦ «Преображенский»",
+      "default": "ОСЦ «Преображенский»",
+      "kind": "text"
+    },
+    "contacts_8": {
+      "group": "Контакты",
+      "label": "Москва, Троицкий административный округ, Краснопахорский район, квартал № 71",
+      "default": "Москва, Троицкий административный округ, Краснопахорский район, квартал № 71",
+      "kind": "text"
+    },
+    "contacts_9": {
+      "group": "Контакты",
+      "label": "+7 (929) 930-45-45",
+      "default": "+7 (929) 930-45-45",
+      "kind": "phone"
+    },
+    "image_0": {
+      "group": "Фотографии страниц",
+      "label": "Главный экран",
+      "default": "/assets/0fc08f82664e06623a79.webp",
+      "kind": "image"
+    },
+    "image_1": {
+      "group": "Фотографии страниц",
+      "label": "О центре",
+      "default": "https://vlagere.ru/upload/iblock/e22/aium3wx7683c9rm30v0cfgfjjv3fmegj.jpg",
+      "kind": "image"
+    },
+    "image_2": {
+      "group": "Фотографии страниц",
+      "label": "Карточка программы 1",
+      "default": "https://vlagere.ru/upload/iblock/7ea/rd665w26r9snm00o09885p4zheebofij.jpg",
+      "kind": "image"
+    },
+    "image_3": {
+      "group": "Фотографии страниц",
+      "label": "Карточка программы 2",
+      "default": "https://vlagere.ru/upload/iblock/674/11u61oa8f1d73so6ihpvkxcjer6ms5z7.jpg",
+      "kind": "image"
+    },
+    "image_4": {
+      "group": "Фотографии страниц",
+      "label": "Карточка программы 3",
+      "default": "https://vlagere.ru/upload/iblock/959/utsm4pawx7busuypxshmd8ypo776dmw3.jpg",
+      "kind": "image"
+    },
+    "image_5": {
+      "group": "Фотографии страниц",
+      "label": "Карточка программы 4",
+      "default": "https://vlagere.ru/upload/iblock/ef2/wzpwa153lptsfse5j5sttsqblajofk1f.jpg",
+      "kind": "image"
+    },
+    "image_6": {
+      "group": "Фотографии страниц",
+      "label": "Карточка программы 5",
+      "default": "https://vlagere.ru/upload/iblock/02b/oei8c157g30nlyk5nl9exmve3ar0ni92.jpg",
+      "kind": "image"
+    },
+    "image_7": {
+      "group": "Фотографии страниц",
+      "label": "Карточка программы 6",
+      "default": "https://vlagere.ru/upload/iblock/c7e/drknrmdmsrxhxsj2m2mt7ecdhzhbani2.jpg",
+      "kind": "image"
+    }
+  },
+  "photos": [
+    {
+      "id": "provided-1",
+      "order": 1,
+      "caption": "Торжественное мероприятие",
+      "image": "/assets/0fc08f82664e06623a79.webp",
+      "source": "Предоставленный фотоархив",
+      "category": "Мероприятия",
+      "hidden": false
+    },
+    {
+      "id": "provided-2",
+      "order": 2,
+      "caption": "Инструктор и участники на площадке",
+      "image": "/assets/8d342d2de3f2eba573ef.webp",
+      "source": "Предоставленный фотоархив",
+      "category": "Занятия",
+      "hidden": false
+    },
+    {
+      "id": "provided-3",
+      "order": 3,
+      "caption": "Показательное выступление на площадке",
+      "image": "/assets/328c2da25d47cb41e4a9.webp",
+      "source": "Предоставленный фотоархив",
+      "category": "Мероприятия",
+      "hidden": false
+    },
+    {
+      "id": "provided-4",
+      "order": 4,
+      "caption": "Кадр с демонстрационного мероприятия",
+      "image": "/assets/74697057392727b0c483.webp",
+      "source": "Предоставленный фотоархив",
+      "category": "Мероприятия",
+      "hidden": false
+    },
+    {
+      "id": "provided-5",
+      "order": 5,
+      "caption": "Участник мероприятия в экипировке",
+      "image": "/assets/838772bbd89b1332c646.webp",
+      "source": "Предоставленный фотоархив",
+      "category": "Мероприятия",
+      "hidden": false
+    },
+    {
+      "id": "real-1",
+      "order": 6,
+      "caption": "Территория и корпуса",
+      "image": "https://vlagere.ru/upload/iblock/557/ps7c7olmtmgh2qucw3m9v1yep1a9x126.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Инфраструктура",
+      "hidden": false
+    },
+    {
+      "id": "real-2",
+      "order": 7,
+      "caption": "Спортивный зал",
+      "image": "https://vlagere.ru/upload/iblock/e22/aium3wx7683c9rm30v0cfgfjjv3fmegj.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Спорт",
+      "hidden": false
+    },
+    {
+      "id": "real-3",
+      "order": 8,
+      "caption": "Полоса препятствий",
+      "image": "https://vlagere.ru/upload/iblock/959/utsm4pawx7busuypxshmd8ypo776dmw3.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Спорт",
+      "hidden": false
+    },
+    {
+      "id": "real-4",
+      "order": 9,
+      "caption": "Жилые комнаты",
+      "image": "https://vlagere.ru/upload/iblock/f68/6plp5vtjuf41f205a1sf706zn9vvjn7q.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Инфраструктура",
+      "hidden": false
+    },
+    {
+      "id": "real-5",
+      "order": 10,
+      "caption": "Тренажёрный зал",
+      "image": "https://vlagere.ru/upload/iblock/02b/oei8c157g30nlyk5nl9exmve3ar0ni92.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Спорт",
+      "hidden": false
+    },
+    {
+      "id": "real-6",
+      "order": 11,
+      "caption": "Питание в лагере",
+      "image": "https://vlagere.ru/upload/iblock/a98/m0n11nfm47rp2s5vyynpjsyhgwvo2xhf.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Инфраструктура",
+      "hidden": false
+    },
+    {
+      "id": "real-7",
+      "order": 12,
+      "caption": "Учебный класс",
+      "image": "https://vlagere.ru/upload/iblock/674/11u61oa8f1d73so6ihpvkxcjer6ms5z7.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Занятия",
+      "hidden": false
+    },
+    {
+      "id": "real-8",
+      "order": 13,
+      "caption": "Столовая",
+      "image": "https://vlagere.ru/upload/iblock/a99/k21vgj799tgki8jzxpqy9tjmjin49vw0.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Инфраструктура",
+      "hidden": false
+    },
+    {
+      "id": "real-9",
+      "order": 14,
+      "caption": "Верёвочная переправа — архив лагеря",
+      "image": "https://vlagere.ru/upload/iblock/614/614fd0bab39eaa0fd30fe8799f8cdcb8.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Спорт",
+      "hidden": false
+    },
+    {
+      "id": "real-10",
+      "order": 15,
+      "caption": "Скалодром",
+      "image": "https://vlagere.ru/upload/iblock/ef2/wzpwa153lptsfse5j5sttsqblajofk1f.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Спорт",
+      "hidden": false
+    },
+    {
+      "id": "real-11",
+      "order": 16,
+      "caption": "Историческая экскурсия",
+      "image": "https://vlagere.ru/upload/iblock/637/1xyyf19zcaesfjg780x1xq5g48l6xpat.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Мероприятия",
+      "hidden": false
+    },
+    {
+      "id": "real-12",
+      "order": 17,
+      "caption": "Волейбол",
+      "image": "https://vlagere.ru/upload/iblock/c7e/drknrmdmsrxhxsj2m2mt7ecdhzhbani2.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Спорт",
+      "hidden": false
+    },
+    {
+      "id": "real-13",
+      "order": 18,
+      "caption": "Вечернее мероприятие",
+      "image": "https://vlagere.ru/upload/iblock/e27/kqgc0letndrpgfg5n9s2h2eal84oovll.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Мероприятия",
+      "hidden": false
+    },
+    {
+      "id": "real-14",
+      "order": 19,
+      "caption": "Спортивная разминка",
+      "image": "https://vlagere.ru/upload/iblock/2d2/u9d1tt0zmbhe2ay2yiies3314lexgq6z.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Спорт",
+      "hidden": false
+    },
+    {
+      "id": "real-15",
+      "order": 20,
+      "caption": "Туристические узлы",
+      "image": "https://vlagere.ru/upload/iblock/d84/r2fly2xvfgbv1btp84lp3t551s3l1dpp.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Занятия",
+      "hidden": false
+    },
+    {
+      "id": "real-16",
+      "order": 21,
+      "caption": "Творческий вечер",
+      "image": "https://vlagere.ru/upload/iblock/09e/gvk6f5p365j1cvk3jo2rc4ydta1e60db.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Мероприятия",
+      "hidden": false
+    },
+    {
+      "id": "real-17",
+      "order": 22,
+      "caption": "Командная игра",
+      "image": "https://vlagere.ru/upload/iblock/7ea/rd665w26r9snm00o09885p4zheebofij.jpg",
+      "source": "https://vlagere.ru/camp/federatsiya-letniy/",
+      "category": "Занятия",
+      "hidden": false
+    },
+    {
+      "id": "archive-96ce55fff6bf8a47c706",
+      "caption": "Групповая фотография с флагами",
+      "image": "/assets/96ce55fff6bf8a47c706.webp",
+      "category": "Мероприятия",
+      "hidden": false,
+      "source": "Фотоархив пользователя"
+    },
+    {
+      "id": "archive-0f3488cf3cb6ab40f0fe",
+      "caption": "Общая фотография участников",
+      "image": "/assets/0f3488cf3cb6ab40f0fe.webp",
+      "category": "Мероприятия",
+      "hidden": false,
+      "source": "Фотоархив пользователя"
+    },
+    {
+      "id": "archive-25988d1b12f9a228c28b",
+      "caption": "Встреча с гостем",
+      "image": "/assets/25988d1b12f9a228c28b.webp",
+      "category": "Мероприятия",
+      "hidden": false,
+      "source": "Фотоархив пользователя"
+    },
+    {
+      "id": "archive-70af81451a54c0e76525",
+      "caption": "Торжественная церемония",
+      "image": "/assets/70af81451a54c0e76525.webp",
+      "category": "Мероприятия",
+      "hidden": false,
+      "source": "Фотоархив пользователя"
+    },
+    {
+      "id": "archive-3860333f5e114c828d25",
+      "caption": "Встреча в центре",
+      "image": "/assets/3860333f5e114c828d25.webp",
+      "category": "Мероприятия",
+      "hidden": false,
+      "source": "Фотоархив пользователя"
+    },
+    {
+      "id": "archive-eab6291bbdae21b4cc2e",
+      "caption": "Беседа с участниками",
+      "image": "/assets/eab6291bbdae21b4cc2e.webp",
+      "category": "Мероприятия",
+      "hidden": false,
+      "source": "Фотоархив пользователя"
+    },
+    {
+      "id": "archive-09ca36acf74458c2501f",
+      "caption": "Групповая фотография",
+      "image": "/assets/09ca36acf74458c2501f.webp",
+      "category": "Мероприятия",
+      "hidden": false,
+      "source": "Фотоархив пользователя"
+    },
+    {
+      "id": "archive-4859f645da6bb71467c5",
+      "caption": "Общая фотография у корпуса",
+      "image": "/assets/4859f645da6bb71467c5.webp",
+      "category": "Мероприятия",
+      "hidden": false,
+      "source": "Фотоархив пользователя"
+    },
+    {
+      "id": "archive-d7e57cf365b8e4ad6ffa",
+      "caption": "Показ документального фильма",
+      "image": "/assets/d7e57cf365b8e4ad6ffa.webp",
+      "category": "Мероприятия",
+      "hidden": false,
+      "source": "Фотоархив пользователя"
+    }
+  ]
+}
